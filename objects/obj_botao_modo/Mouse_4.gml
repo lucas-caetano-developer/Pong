@@ -1,0 +1,1 @@
+global.modo_jogo = !global.modo_jogo;
